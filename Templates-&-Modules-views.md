@@ -96,17 +96,17 @@ Two html elements around module with stop option:
 
 In views, you have access to several things :
 
- * "unique_id": An unique id that can be used to define html tag(s).
+ * $unique_id: An unique id that can be used to define html tag(s).
             
- * 'module': The module with his 'name':string, 'title':string, 'nature':string, 'unique':boolean, 'lang':AngkorCMSLang
+ * $module: The module with his 'name':string, 'title':string, 'nature':string, 'unique':boolean, 'lang':AngkorCMSLang
             
- * $module-name: The module define by the package that declare it. (for example slideshows)
+ * $'module-name': The module define by the package that declare it. (for example slideshows)
             
- * 'parameters': Array containing "url_base" that is the url created with the slug of the AngkorCMSPageTrans that the visitor is currently on
+ * $parameters: Array containing "url_base" that is the url created with the slug of the AngkorCMSPageTrans that the visitor is currently on
             
- * 'attributes': Attributes used to create div around each modules (3) (The modules are already created but you can still have access to it)
+ * $attributes: Attributes used to create div around each modules (3) (The modules are already created but you can still have access to it)
             
- * 'attr': attributes to pass to modules (4), Attributes that you can use in your modules to allow user to customize plugins (for example letting them choose the CSS class of some HTML elements)
+ * $attr: attributes to pass to modules (4), Attributes that you can use in your modules to allow user to customize plugins (for example letting them choose the CSS class of some HTML elements)
 
 ## Display views like a full module
 
