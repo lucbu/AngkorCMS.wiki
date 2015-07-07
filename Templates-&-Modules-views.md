@@ -17,8 +17,12 @@ In the template, you'll have to display each blocks like this:
 3. Optional, attributes used to create html element(s) around each modules
 4. Optional, attributes to pass to modules
 
-## How the create $attributes
+## Creating the variable $attributes
+
+This variable will be usefull only if the variable 'showDiv' in the config files of the module is set to false.
+
 If you declare juste one HTML element being around the module, you'll have to set an array it the principal array (Example: `[["type"=>"section"]]`)
+
 Each key you add can be declare as an array, the value will loop.
 Several key are available :
 * id (boolean)  : if you want to display the module title as id in the html element (false by default)
