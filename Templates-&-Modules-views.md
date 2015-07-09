@@ -19,7 +19,7 @@ In the template, you'll have to display each blocks like this:
 
 ## Creating the variable $attributes
 
-This variable will be usefull only if the variable 'showDiv' in the config files of the module is set to false.
+This variable will be usefull only if the variable '**showDiv**' in **the config files of the module** is set to **false**.
 
 If you declare juste one HTML element being around the module, you'll have to set an array it the principal array (Example: `[["type"=>"section"]]`)
 
