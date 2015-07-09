@@ -19,7 +19,16 @@ A unique module is a module that can’t be adapted to a new item, like the logi
 
 There is a need of a ViewComposer to render the view which has to be shown.
 
-The installation of the plugin will be a seed of his information in the table angkorcms_modules and the publishing of his Blade/JS/CSS file.
+The installation of the plugin will be a seed of his information in the table angkorcms_modules and the publishing of his Blade/JS/CSS file, here is an example:
+```
+DB::table('angkorcms_modules')->insert(array(
+	'name' => 'Change Lang',
+	'title' => '',
+	'unique' => true,
+	'nature' => 'changelang',
+	'lang_id' => null,
+));
+```
 
 ### Customizable:
 A customizable module, is a module that depend on an item like a slideshow which will contains slides, or a map which will contains location or others information.
