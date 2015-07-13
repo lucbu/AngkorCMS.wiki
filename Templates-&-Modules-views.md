@@ -113,7 +113,7 @@ In views, you have access to several things :
 
 In the module you can use the function 
 
-'AngkorBlade::createViewAsModule($view, $attributes, $data)'
+`AngkorBlade::createViewAsModule($view, $attributes, $data)`
 
  * $view         : the path to the view to display
  * $attributes   : just pass the $attributes the view is getting
