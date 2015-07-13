@@ -3,11 +3,12 @@
 ## The method
 In the template, you'll have to display each blocks like this:
 ```
-{!! AngkorBlade::display(
-    $blocks['body'], (1)
-    $parameters, (2)
-    $attributes, (3)
-    $attributesToView (4)
+{!! 
+    AngkorBlade::display(
+        $blocks['body'], (1)
+        $parameters, (2)
+        $attributes, (3)
+        $attributesToView (4)
     ) 
 !!}
 ```
@@ -110,8 +111,12 @@ In views, you have access to several things :
 
 ## Display views like a full module
 
-In the module you can use the function AngkorBlade::createViewAsModule($view, $attributes, $data)
+In the module you can use the function 
+
+'AngkorBlade::createViewAsModule($view, $attributes, $data)'
+
  * $view         : the path to the view to display
  * $attributes   : just pass the $attributes the view is getting
  * $data         : data the value need to be displayed
+
 It'll make the view look like a module (can be usefull for example to list the news)
